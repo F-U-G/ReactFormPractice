@@ -14,12 +14,12 @@ function App() {
   }
   */
 
-  // heres a better way:
+  // here's a better way:
   function signUp(formData) {
     const email = formData.get("email")
-    //resets the form automatically
-    // you also dont need to specifiy post when using the action way
-    // does not refresh either so you dont need to prevent default
+    // resets the form automatically
+    // you also dont need to specify post when using the action way.
+    // does not refresh either so you dont need to prevent default.
   }
 
   return (
